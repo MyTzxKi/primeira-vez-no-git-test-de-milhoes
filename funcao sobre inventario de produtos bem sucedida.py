@@ -53,7 +53,7 @@ def mostrar_inventario():
         print(
             f"{producto['id']:<5}"
             f"{producto['nombre']:<20}"
-            f"{producto['precio']:<14.2f}"
+            f"{producto['precio']:<15.2f}"
             f"{producto['stock']:<10}"
         )
 
